@@ -32,7 +32,6 @@ $mainEl.classList.add("flex-ctr");
 // Set the background color of topMenuEl to the value stored in the --top-menu-bg CSS custom property.
 // Add a class of flex-around to topMenuEl.
 // Progress Check - Here's what the page should look like so far:
-const $header = document.querySelector("header");
 const $topMenuEl = document.querySelector("#top-menu");
 $topMenuEl.style.backgroundColor = "var(--top-menu-bg)";
 $topMenuEl.style.height = "100%";
