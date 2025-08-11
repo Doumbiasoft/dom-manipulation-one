@@ -33,12 +33,10 @@ $mainEl.classList.add("flex-ctr");
 // Add a class of flex-around to topMenuEl.
 // Progress Check - Here's what the page should look like so far:
 const $header = document.querySelector("header");
-const $topMenuEl = document.createElement("nav");
-$topMenuEl.setAttribute("id", "top-menu");
+const $topMenuEl = document.querySelector("#top-menu");
 $topMenuEl.style.backgroundColor = "var(--top-menu-bg)";
 $topMenuEl.style.height = "100%";
 $topMenuEl.classList.add("flex-around");
-$header.appendChild($topMenuEl);
 
 // Part 3: Adding Menu Buttons
 // Very often, you will be working with data provided by external sources in a variety of ways. For this project, copy the following data structure to the top of your index.js file; you will use it to create your menu buttons.
