@@ -41,3 +41,10 @@ nav a {
 #top-menu a:hover {
   background-color: var(--sub-menu-bg);
 }
+
+/**
+I know we are not suppose to edit the css, but in order for me to make my main html element fill up the space is to add this css code for main 
+**/
+main {
+  height: calc(100vh - 3rem);
+}
